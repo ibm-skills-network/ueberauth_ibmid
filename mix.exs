@@ -28,7 +28,7 @@ defmodule UeberauthIBMId.Mixfile do
   defp deps do
     [
       {:oauth2, "~> 2.0"},
-      {:ueberauth, "~> 0.11"},
+      {:ueberauth, "~> 0.12"},
       {:ex_doc, "~> 0.40", only: :dev, runtime: false}
     ]
   end
